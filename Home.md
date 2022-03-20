@@ -1,6 +1,6 @@
 Welcome to the theaterNotizen wiki!
 
-# Bühnenkampf
+# Fechten
 
 ## Grundlagen
 
@@ -11,3 +11,10 @@ Welcome to the theaterNotizen wiki!
 ## Videos
 
 * [zum Einstieg. ganz einfach](https://www.youtube.com/watch?v=viuL1XvYnlw)
+* [Hiebe](https://www.youtube.com/watch?v=5OZUKLRVoQ0)
+
+
+# unbewaffneter Kampf
+
+## Videos
+* [Klatschgeräusche](https://www.youtube.com/channel/UCrphv40EsAaCxfIa5KwO9Eg)
